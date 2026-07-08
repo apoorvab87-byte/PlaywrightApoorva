@@ -1,9 +1,10 @@
-name: Playwright Testsyml
+name: Playwright Teststimer
 
 on:
-    workflow_dispatch:
+  workflow_dispatch:
+
   schedule:
-    - cron: '50 4 * * *'    
+    - cron: '52 4 * * *'    
 jobs:
   test:
     timeout-minutes: 60
